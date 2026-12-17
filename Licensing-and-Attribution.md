@@ -6,11 +6,11 @@
 
 Dr. Julian Smart authorized public MIT redistribution of the parts of the original DialogBlocks application code and documentation that he or Anthemion Software controls, including rebuilt binaries incorporating those parts. The maintainer confirmed this scope on December 17, 2026. The MIT license permits use, modification and redistribution, including in commercial projects, subject to the applicable copyright and permission-notice requirements. It includes a warranty disclaimer. Refer to the complete text rather than this summary.
 
-The 5.22 maintenance line includes:
+The 5.22 maintenance line, now also on the default branch, includes:
 
-- [MIT license text](https://github.com/oodler577/DialogBlocks/blob/maintenance/5.22/LICENSE).
-- [License scope and permission record](https://github.com/oodler577/DialogBlocks/blob/maintenance/5.22/LICENSE.md).
-- [Third-party notices](https://github.com/oodler577/DialogBlocks/blob/maintenance/5.22/THIRD-PARTY-NOTICES).
+- [MIT license text](https://github.com/oodler577/DialogBlocks/blob/main/LICENSE).
+- [License scope and permission record](https://github.com/oodler577/DialogBlocks/blob/main/LICENSE.md).
+- [Third-party notices](https://github.com/oodler577/DialogBlocks/blob/main/THIRD-PARTY-NOTICES).
 
 The Windows portable ZIP and Setup and Linux tarball are designed to include those notices. The community-maintained installer uses an informational license-and-notices page instead of the historical proprietary agreement.
 

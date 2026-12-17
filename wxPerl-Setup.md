@@ -19,7 +19,7 @@ Open a shell in that installation's configured environment. Run:
 
 ```sh
 perl -v
-perl -MWx -e "print qq(Wx $Wx::VERSION\n)"
+perl -MWx -e "print Wx->VERSION, chr 10"
 ```
 
 The second command loads Wx and prints its module version. If it reports a missing shared library or cannot load Wx, resolve the environment before trying GUI code. A successful module load is not proof that every widget or event works. Run an official wxPerl sample and interact with its window before marking the setup verified.
