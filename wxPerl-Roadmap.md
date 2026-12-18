@@ -27,7 +27,9 @@ Keep design data independent of language. A widget may need different constructo
 
 Every byte outside recognized generated regions belongs to the programmer. Planned generation must preserve custom code including Unicode and mixed line endings, detect duplicate/damaged markers and external edits, and perform recoverable writes. Preserve existing supported project settings and earlier output layout contracts. Change formats only through explicit migration to a copy.
 
-The eventual wxGlade migration investigation includes project/import compatibility and recognition of existing wxGlade Perl markers. Existing wxGlade projects and custom code must not be silently overwritten; importer fidelity will be tested before claiming interoperability.
+Keep editing existing `.wxg` designs in [wxGlade for Windows](wxPerl-Setup#generating-perl-with-wxglade-on-windows). DialogBlocks 5.21 and 5.22 cannot import those projects or regenerate their Perl output.
+
+Future migration work will test project import and recognition of wxGlade Perl markers on copies. Verify that custom code survives regeneration before claiming interoperability.
 
 ## Demo and acceptance
 

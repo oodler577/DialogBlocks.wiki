@@ -38,6 +38,7 @@ These are historical reference topics. In particular do not follow obsolete purc
 - [Maintained wxPerl repository (Johan Vromans)](https://github.com/sciurius/wxPerl) and [releases](https://github.com/sciurius/wxPerl/releases) — current binding source, notes and testing.
 - [Alien::wxWidgets releases](https://github.com/sciurius/perl-Alien-wxWidgets/releases) — native toolkit discovery/build dependencies for compatible Wx releases.
 - [Wx on MetaCPAN](https://metacpan.org/pod/Wx) and [Wx::Demo](https://metacpan.org/pod/Wx::Demo) — module and examples; confirm versions before using.
+- [wxGlade 1.1.1 for Windows x64](https://github.com/oodler577/wxGlade/releases/tag/v1.1.1-win.1) — community installer and portable ZIP with Python included. Follow the [wxPerl setup guide](wxPerl-Setup#generating-perl-with-wxglade-on-windows) to generate Perl and package the result with Martha.
 - [wxGlade source-generation reference](https://wxglade.sourceforge.net/docs/source_code.html) — useful design comparison for the future Perl export workflow.
 - [Martha](https://github.com/The-Perl-Cottage-Guild/Martha) — separate Windows Perl application packager (not a current DialogBlocks plugin).
 
